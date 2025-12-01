@@ -1,3 +1,61 @@
 @charset 'UTF-8';
 
 
+/* Paleta de Cores
+1. Azul marinho escuro – #0F172A
+    Para textos principais, 
+2. Cinza bem claro azulado – #E5F0FF
+    Para o fundo 
+*/
+
+* {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html{
+    background-image: linear-gradient(to top, #2d406d, #cadaf0); ;
+    height: 100vh;
+    width: 100vw;
+}
+
+main{
+    color: #2d406d;
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+}
+
+section#login{
+    background-color: #c3d5f3;
+    width: 250px;
+    height: 500px;
+    position: absolute;
+    overflow: hidden;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px #b1d2ff9c;
+    border: 1px solid #a3c7fa;
+    transition: width .3s, height .3s;
+    
+}   
+
+section#login > div#imagem{
+    background: #E5F0FF url(../imagens/fundo2.jpg.jpg) no-repeat;
+    background-size: cover;
+    background-position: left bottom;
+    height: 200px;
+}
+
+section#login > div#formulario{
+   display: block;
+    padding: 10px;
+}
+    
+   
+    
+    
