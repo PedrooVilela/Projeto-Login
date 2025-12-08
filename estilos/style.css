@@ -2,7 +2,7 @@
 
 
 /* Paleta de Cores
-1. Azul marinho escuro – #0F172A
+1. Azul marinho escuro – #2d406d
     Para textos principais, 
 2. Cinza bem claro azulado – #E5F0FF
     Para o fundo 
@@ -31,7 +31,7 @@ main{
 section#login{
     background-color: #c3d5f3;
     width: 250px;
-    height: 500px;
+    height: 515px;
     position: absolute;
     overflow: hidden;
     top: 50%;
@@ -40,8 +40,7 @@ section#login{
     border-radius: 20px;
     box-shadow: 0px 0px 10px #b1d2ff9c;
     border: 1px solid #a3c7fa;
-    transition: width .3s, height .3s;
-    
+    transition: width .3s, height .3s; 
 }   
 
 section#login > div#imagem{
@@ -55,7 +54,60 @@ section#login > div#formulario{
    display: block;
     padding: 10px;
 }
-    
+
+div#formulario > h1{ 
+    font-size: 2em;  
+}
+
+div#formulario > p{
+    font-size: 1.2em;
+}
+
+form > div.campo{
+   display: block;
+   width: 100%;
+   height: 40px;
+   border-radius: 5px;
+   margin: 5px 0px;
+}
+
+
+
+form > input[type="submit"]{
+    display: block;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    background-color: #2d406d;
+    color: #E5F0FF;
+    border: none;
+    border-radius: 5px;
+}
+
+form > input[type="submit"]:hover{
+    background-color: #1b2540;
    
+}
+form > a.botao{
+    display: block;
+    text-align: center;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    margin-top: 5px;
+    padding-top: 5px;
+    background-color: #2d406d;
+    color: #E5F0FF;
+    border: 1px solid #1b2540;
+    border-radius: 5px;
+    text-decoration: none;
     
-    
+}
+
+form > a.botao:hover{
+    background-color: #1b2540;
+}
+
+form > a.botao > i{
+    font-size: 0.8em;
+}

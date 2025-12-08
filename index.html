@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Página de Login</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="stylesheet" href="estilos/style.css">
     <link rel="stylesheet" href="estilos/media-queries.css">
 </head>
@@ -19,8 +20,16 @@
                 <h1>Login</h1>
                 <p>Seja bem-vindo(a) novamente. Faça login para acessar sua conta e poder fazer as configurações no seu ambiente.</p>
                 <form action="login.php" method="post">
-
-
+                    <div class="campo">
+                        <label for="ilogin"><i class="material-icons">person</i></label>
+                        <input type="email" id="ilogin" name="login" placeholder="Digite seu e-mail" required maxlength="30">
+                    </div>
+                    <div class="campo">
+                        <label for="isenha"><i class="material-icons">vpn_key</i></label>
+                        <input type="password" id="isenha" name="senha" placeholder="Digite sua senha" required minlength="8" maxlength="16">
+                    </div>
+                    <input type="submit" value="Entrar">
+                    <a href="esqueci.html" class="botao">Esqueci a Senha <i class="material-icons">mail</i></a>
                 </form>
 
 
